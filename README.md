@@ -97,7 +97,7 @@ For more information about the dataset, visit: [Beach Water Quality - Automated 
 ## Contributors
 
 - Youssef Shaaban
-- Ahmed Osama
+- Ahmed Osama ([@FrozenWanderer](https://github.com/FrozenWanderer))
 - Alhassan Mohamed
 - Amr Yasser
 
